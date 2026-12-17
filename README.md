@@ -19,8 +19,7 @@
 
 ### 👨‍💻 About Me
 
-```yaml
-name: Niraj Sonawane
+<pre><code>name: Niraj Sonawane
 education: B.Sc. Computer Science (TYBSc-CS)
 role: Aspiring Full Stack Developer & CS Student
 focus:
@@ -28,4 +27,70 @@ focus:
   - AI-Powered Student & Automation Tools
   - Internet of Things (IoT) & Robotics
   - Linux / Ubuntu Workflows
-goal: Building scalable, real-world applications
+goal: Building scalable, real-world applications</code></pre>
+
+- 🔭 **Currently working on:** [AI-Campus-Companion](https://github.com/snniraj163-cyber/AI-Campus-Companion) & Full-Stack Web Development
+- 🌱 **Currently learning:** React, Node.js, Databases, and System Design
+- 🛠️ **Academic focus:** IoT, Robotics, Compiler Construction & Linux
+- 💡 **Passionate about:** Hackathons, tech debates, and problem-solving
+
+---
+
+### ⚡ Tech Stack & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css&theme=dark" alt="Languages" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,mysql,mongodb&theme=dark" alt="Web and DB" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,arduino,figma&theme=dark" alt="Tools" />
+</div>
+
+---
+
+### 🚀 Featured Project
+
+<div align="center">
+  <a href="https://github.com/snniraj163-cyber/AI-Campus-Companion">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=snniraj163-cyber&repo=AI-Campus-Companion&theme=tokyonight&hide_border=true" alt="AI-Campus-Companion" />
+  </a>
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=snniraj163-cyber&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snniraj163-cyber&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=snniraj163-cyber&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/snniraj163-cyber/snniraj163-cyber/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
+
+---
+
+### 🌐 Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/niraj-sonawane-576403359" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/snniraj163-cyber" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
+
+<!-- Animated Wave Footer -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:203A43,100:0F2027&height=110&section=footer" />
+</div>
