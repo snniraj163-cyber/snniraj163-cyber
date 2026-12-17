@@ -39,12 +39,21 @@ goal: Building scalable, real-world applications</code></pre>
 ### ⚡ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css&theme=dark" alt="Languages" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap,mysql,mongodb&theme=dark" alt="Web and DB" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,arduino,figma&theme=dark" alt="Tools" />
+
+#### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js&theme=dark" alt="Programming Languages" />
+
+#### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="Frontend Development" />
+
+#### ⚙️ Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb&theme=dark" alt="Backend and Databases" />
+
+#### 🛠️ Tools, OS & Hardware
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,arduino,figma&theme=dark" alt="Tools, OS and Hardware" />
+
 </div>
+
 
 ---
 
